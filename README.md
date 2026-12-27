@@ -10,9 +10,15 @@ RDBScore investigates how database design properties can be extracted, reconstru
 
 The project builds on a sequence of earlier studies on relational schema analysis, semantic data quality, and LLM-assisted SQL remediation. RDBScore is the current research initiative, rather than the title of an earlier publication.
 
-## Research Evolution
+## Methodological Foundation
 
-![Research evolution: work on relational schema analysis in 2025, semantic data quality at DEXA 2025, and SQL remediation at ICSE/LLM4Code 2026 informs current RDBScore research.](assets/research-evolution.svg)
+![Data Quality Assessment and Scoring Methodology: audit request, database connection, metadata extraction, code generation, semantic data quality evaluation, scoring, and audit reporting.](assets/methodology.png)
+
+*Data Quality Assessment and Scoring Methodology — DEXA 2025, Figure 1.*
+
+This methodology provides one of the foundations of RDBScore, connecting database metadata extraction, LLM-assisted code generation, semantic data quality assessment, and scoring to an actionable audit report.
+
+## Research Evolution
 
 ### 2025 — Relational Schema Analysis and Data Quality Assessment
 
@@ -86,7 +92,7 @@ The ICSE study reported 88.6% referential correctness, 95.1% non-destructive dry
 
 | Path | Contents |
 |---|---|
-| [assets/](assets/) | Research evolution diagram |
+| [assets/](assets/) | DEXA 2025 methodology figure |
 | [research/vldb2025/](research/vldb2025/) | Historical research manuscript and representative experimental artifacts |
 | [research/vldb2025/models/](research/vldb2025/models/) | Relational schema descriptions |
 | [research/vldb2025/notebooks/](research/vldb2025/notebooks/) | LLM-assisted assessment notebook and prototype code |
