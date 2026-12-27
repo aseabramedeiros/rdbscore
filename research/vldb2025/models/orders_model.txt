@@ -1,0 +1,1059 @@
+Tabela: Suppliers
+Colunas:
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: OrderItems
+Colunas:
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Currency, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: LoyaltyPrograms
+Colunas:
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BeneficiaryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: SupportTickets
+Colunas:
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Coupons
+Colunas:
+  - Nome: HolderName, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MessageBody, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BeneficiaryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: ExchangeRates
+Colunas:
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: KYCStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: ShippingAddresses
+Colunas:
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: UserRoles
+Colunas:
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MessageBody, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Notifications
+Colunas:
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: HolderName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: SupportAgents
+Colunas:
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TokenValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: HolderName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: ShippingMethods
+Colunas:
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TokenValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: CallLogs
+Colunas:
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MessageBody, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BudgetAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Customers
+Colunas:
+  - Nome: BeneficiaryName, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TokenValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: ProductInventory
+Colunas:
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: KYCStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: SalesRegions
+Colunas:
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Currency, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Returns
+Colunas:
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: AccountingEntries
+Colunas:
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: KYCStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: LiveChats
+Colunas:
+  - Nome: BudgetAmount, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Invoices
+Colunas:
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BeneficiaryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Currency, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Orders
+Colunas:
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MessageBody, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: ProductPricing
+Colunas:
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: KYCStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: TaxRates
+Colunas:
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BudgetAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: BankAccounts
+Colunas:
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: GiftCards
+Colunas:
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: HolderName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ErrorMessage, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: LoginHistory
+Colunas:
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BeneficiaryName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: Products
+Colunas:
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: SecurityAnswer, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: AuditLogs
+Colunas:
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DiscountCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: UserDevices
+Colunas:
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaxID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Rate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TokenValue, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: DeliveryTracking
+Colunas:
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PreferenceSetting, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: CustomerPreferences
+Colunas:
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ScheduleDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: Payments
+Colunas:
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: Latitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClientID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ClosureDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: SalesRepresentatives
+Colunas:
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ServiceFee, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: PromotionalOffers
+Colunas:
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: CustomerContacts
+Colunas:
+  - Nome: Status, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: MessageBody, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReportDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: Discounts
+Colunas:
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: JointHolderID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GoalName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AnalyticsData, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: ProductCategories
+Colunas:
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PrepaymentAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FraudScore, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: StatementDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: StockTransfers
+Colunas:
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: DepositAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: SupportTicketID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: Reviews
+Colunas:
+  - Nome: EventType, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: PartnerBankID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: InvestmentType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: CustomerFeedback
+Colunas:
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: OfferCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: LoanID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: OrderStatus
+Colunas:
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: Address, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Email, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: GatewayName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PhoneNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: FeedbackSurveys
+Colunas:
+  - Nome: StatusCode, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: CardNumber, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Currency, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReferralCode, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: WealthAdvisor, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AssetValue, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: LoyaltyPoints
+Colunas:
+  - Nome: Amount, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: LimitAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClearanceDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TransactionID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: PurchaseOrders
+Colunas:
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: EmployeeID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Status, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: AssessmentType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: GuarantorName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Currency, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BudgetAmount, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: CustomerAddresses
+Colunas:
+  - Nome: TransactionDate, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: IdentityDocument, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ATMCode, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: CampaignName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ReminderDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: PurchaseOrderItems
+Colunas:
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ConversionRate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: WalletBalance, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PermissionLevel, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Score, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: MarketingCampaigns
+Colunas:
+  - Nome: ChequeNumber, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: FundName, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: MerchantID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: ApplicationDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: DisputeReason, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: TaskStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccessTime, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: OverdraftLimit, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Warehouses
+Colunas:
+  - Nome: CategoryName, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ClaimAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: VirtualCardID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: BudgetAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeedbackText, Tipo: VARCHAR(250), Primária: False, Nula: False
+
+Tabela: Transactions
+Colunas:
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: True, Nula: True
+  - Nome: LogTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: FeeAmount, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AccountID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: JobName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: AttemptCount, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: Refunds
+Colunas:
+  - Nome: SurveyScore, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: PolicyNumber, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: PortfolioName, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: ChargeType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CustomerID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RewardPoint, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: NotificationType, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: PaymentDate, Tipo: VARCHAR(250), Primária: False, Nula: True
+
+Tabela: CustomerSegments
+Colunas:
+  - Nome: InterestRate, Tipo: VARCHAR(250), Primária: True, Nula: False
+  - Nome: DeviceID, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: RequestType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: LoginTime, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: CollateralType, Tipo: VARCHAR(250), Primária: False, Nula: False
+  - Nome: BranchID, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: NotificationStatus, Tipo: VARCHAR(250), Primária: False, Nula: True
+  - Nome: Longitude, Tipo: VARCHAR(250), Primária: False, Nula: True
+
